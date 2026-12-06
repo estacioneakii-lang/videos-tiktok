@@ -1,0 +1,30 @@
+{
+  "scenes": [
+    {"id": "hook", "type": "hook", "emoji": "🤯", "beats": [
+      {"say": "Quatro fatos curiosos", "show": "4 FATOS"},
+      {"say": "que parecem mentira,", "show": "que parecem mentira"},
+      {"say": "mas são verdade!", "show": "mas são verdade"},
+      {"say": "Fica até o final!", "show": "Fica até o final!"}]},
+    {"id": "f1", "type": "fact", "label": "FATO 1", "emoji": "🍌", "emoji2": "☢️", "emoji2_beat": 1, "beats": [
+      {"say": "Primeiro: a banana é levemente radioativa.", "show": "A banana é radioativa"},
+      {"say": "Ela tem potássio, e uma parte dele é naturalmente radioativa.", "show": "Ela tem potássio, e uma parte dele é naturalmente radioativa."},
+      {"say": "Mas calma: a quantidade é tão pequena que não faz mal nenhum!", "show": "Mas a quantidade é tão pequena que não faz mal nenhum!"}]},
+    {"id": "f2", "type": "fact", "label": "FATO 2", "emoji": "⚡", "emoji2": "☀️", "emoji2_beat": 2, "beats": [
+      {"say": "Segundo: um raio é muito mais quente que o Sol.", "show": "Raio é mais quente que o Sol"},
+      {"say": "Ele chega a cerca de trinta mil graus Celsius,", "show": "Ele chega a cerca de 30 mil graus Celsius,"},
+      {"say": "quase cinco vezes a temperatura da superfície do Sol.", "show": "quase 5 vezes a temperatura da superfície do Sol."},
+      {"say": "E dura só uma fração de segundo!", "show": "E dura só uma fração de segundo!"}]},
+    {"id": "f3", "type": "fact", "label": "FATO 3", "emoji": "🦈", "emoji2": "🌳", "emoji2_beat": 2, "beats": [
+      {"say": "Terceiro: os tubarões são mais antigos que as árvores.", "show": "Tubarões vieram antes das árvores"},
+      {"say": "Eles existem há mais de quatrocentos milhões de anos,", "show": "Eles existem há mais de 400 milhões de anos,"},
+      {"say": "antes de existir qualquer floresta na Terra!", "show": "antes de existir qualquer floresta na Terra!"}]},
+    {"id": "f4", "type": "fact", "label": "FATO 4", "emoji": "🦦", "emoji2": "🐚", "emoji2_beat": 2, "beats": [
+      {"say": "Quarto: as lontras-marinhas dão as mãos para dormir.", "show": "Lontras dão as mãos para dormir"},
+      {"say": "Assim, elas não se separam quando a correnteza leva o grupo para longe.", "show": "Assim, elas não se separam quando a correnteza leva o grupo para longe."},
+      {"say": "E ainda usam pedras para abrir conchas!", "show": "E ainda usam pedras para abrir conchas!"}]},
+    {"id": "outro", "type": "outro", "emoji": "💬", "beats": [
+      {"say": "Qual desses você já conhecia?", "show": "Qual desses você já conhecia?"},
+      {"say": "Conta nos comentários", "show": "Conta nos comentários!"},
+      {"say": "e segue o canal para mais fatos curiosos.", "show": "Siga para mais fatos curiosos"}]}
+  ]
+}
