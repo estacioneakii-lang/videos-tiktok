@@ -6,3 +6,7 @@
 5. Raio é mais quente que o Sol
 6. Tubarões são mais antigos que as árvores
 7. Lontras-marinhas dão as mãos para dormir
+8. Vombate faz cocô em forma de cubo
+9. Cleópatra viveu mais perto da ida à Lua que da Grande Pirâmide
+10. Austrália é mais larga que a Lua
+11. Estrela de nêutrons: colher de chá pesa um bilhão de toneladas

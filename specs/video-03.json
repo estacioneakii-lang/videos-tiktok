@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {"id": "hook", "type": "hook", "emoji": "🤯", "beats": [
+      {"say": "Quatro fatos curiosos", "show": "4 FATOS"},
+      {"say": "que parecem inventados,", "show": "parecem inventados"},
+      {"say": "mas são verdade!", "show": "mas são verdade"},
+      {"say": "O último é de outro mundo!", "show": "O último é de outro mundo!"}]},
+    {"id": "f1", "type": "fact", "label": "FATO 1", "emoji": "💩", "emoji2": "🎲", "emoji2_beat": 1, "beats": [
+      {"say": "Primeiro: o vombate faz cocô em forma de cubo.", "show": "O vombate faz cocô em cubos"},
+      {"say": "O intestino dele contrai de um jeito desigual, e isso molda os cantinhos.", "show": "O intestino contrai de forma desigual e molda os cantos."},
+      {"say": "Ele pode fazer até cem cubinhos por dia!", "show": "Pode fazer até 100 cubinhos por dia!"},
+      {"say": "E os cientistas acham que serve para marcar território sem sair rolando.", "show": "Serviria para marcar território sem sair rolando."}]},
+    {"id": "f2", "type": "fact", "label": "FATO 2", "emoji": "👑", "emoji2": "🚀", "emoji2_beat": 2, "beats": [
+      {"say": "Segundo: Cleópatra viveu mais perto da ida à Lua do que da construção da Grande Pirâmide.", "show": "Cleópatra: mais perto da Lua"},
+      {"say": "Quando ela nasceu, a pirâmide já tinha quase dois mil e quinhentos anos.", "show": "Ela nasceu quando a pirâmide tinha quase 2.500 anos."},
+      {"say": "Já o homem pisou na Lua cerca de dois mil anos depois.", "show": "O homem pisou na Lua cerca de 2.000 anos depois."},
+      {"say": "Ou seja: ela está mais perto do foguete!", "show": "Ela está mais perto do foguete!"}]},
+    {"id": "f3", "type": "fact", "label": "FATO 3", "emoji": "🌏", "emoji2": "🌕", "emoji2_beat": 1, "beats": [
+      {"say": "Terceiro: a Austrália é mais larga que a Lua.", "show": "A Austrália é mais larga que a Lua"},
+      {"say": "De leste a oeste, ela tem quase quatro mil quilômetros.", "show": "De leste a oeste, são quase 4.000 km."},
+      {"say": "Já o diâmetro da Lua é de uns três mil e quinhentos.", "show": "O diâmetro da Lua é de uns 3.500 km."},
+      {"say": "Mas, em área total, a Lua ainda ganha de longe!", "show": "Mas em área total a Lua ainda ganha de longe!"}]},
+    {"id": "f4", "type": "fact", "label": "FATO 4", "emoji": "⭐", "emoji2": "🥄", "emoji2_beat": 2, "beats": [
+      {"say": "Quarto: existe estrela do tamanho de uma cidade.", "show": "Estrela do tamanho de cidade"},
+      {"say": "É a estrela de nêutrons, o que sobra da explosão de uma estrela gigante.", "show": "A estrela de nêutrons é o que sobra de uma estrela gigante."},
+      {"say": "Ela é tão densa que uma colher de chá do seu material", "show": "Tão densa que uma colher de chá do seu material"},
+      {"say": "pesaria cerca de um bilhão de toneladas aqui na Terra!", "show": "pesaria cerca de 1 bilhão de toneladas na Terra!"}]},
+    {"id": "outro", "type": "outro", "emoji": "💬", "beats": [
+      {"say": "Qual desses você já conhecia?", "show": "Qual desses você já conhecia?"},
+      {"say": "Conta nos comentários", "show": "Conta nos comentários!"},
+      {"say": "e segue o canal para mais fatos curiosos.", "show": "Siga para mais fatos curiosos"}]}
+  ]
+}
