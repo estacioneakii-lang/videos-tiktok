@@ -10,3 +10,7 @@
 9. Cleópatra viveu mais perto da ida à Lua que da Grande Pirâmide
 10. Austrália é mais larga que a Lua
 11. Estrela de nêutrons: colher de chá pesa um bilhão de toneladas
+12. Flamingos nascem cinzentos (cor vem da comida)
+13. Bebês têm mais ossos que adultos
+14. O Sol tem 99,8% da massa do sistema solar
+15. Oxford é mais velha que o Império Asteca

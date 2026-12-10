@@ -1,0 +1,29 @@
+{
+  "scenes": [
+    {"id": "hook", "type": "hook", "emoji": "🤯", "beats": [
+      {"say": "Quatro fatos curiosos", "show": "4 FATOS"},
+      {"say": "que parecem mentira,", "show": "parecem mentira"},
+      {"say": "mas são verdade!", "show": "mas são verdade"},
+      {"say": "Fica até o final!", "show": "Fica até o final!"}]},
+    {"id": "f1", "type": "fact", "label": "FATO 1", "emoji": "🦩", "emoji2": "🦐", "emoji2_beat": 2, "beats": [
+      {"say": "Primeiro: os flamingos nascem cinzentos, não cor-de-rosa.", "show": "Flamingos nascem cinzentos"},
+      {"say": "A cor vem da comida: algas e camarões cheios de pigmentos.", "show": "A cor vem da comida: algas e camarões cheios de pigmentos."},
+      {"say": "E os filhotes levam alguns anos para ficarem rosados!", "show": "Os filhotes levam alguns anos para ficarem rosados!"}]},
+    {"id": "f2", "type": "fact", "label": "FATO 2", "emoji": "👶", "emoji2": "🦴", "emoji2_beat": 1, "beats": [
+      {"say": "Segundo: um bebê tem mais ossos que um adulto.", "show": "Bebês têm mais ossos que adultos"},
+      {"say": "Ao nascer, são entre duzentos e setenta e cinco e trezentos ossos.", "show": "Ao nascer: de 275 a 300 ossos."},
+      {"say": "Com o tempo, muitos se juntam, e o adulto fica com duzentos e seis.", "show": "Com o tempo muitos se juntam, e o adulto fica com 206."}]},
+    {"id": "f3", "type": "fact", "label": "FATO 3", "emoji": "☀️", "emoji2": "🌍", "emoji2_beat": 2, "beats": [
+      {"say": "Terceiro: o Sol tem quase toda a massa do sistema solar.", "show": "O Sol tem quase toda a massa"},
+      {"say": "São mais de noventa e nove por cento!", "show": "Mais de 99% da massa do sistema solar!"},
+      {"say": "Se ele fosse oco, caberiam mais de um milhão de Terras lá dentro.", "show": "Se fosse oco, caberiam mais de 1 milhão de Terras."}]},
+    {"id": "f4", "type": "fact", "label": "FATO 4", "emoji": "🎓", "emoji2": "🏛️", "emoji2_beat": 2, "beats": [
+      {"say": "Quarto: a Universidade de Oxford é mais velha que o Império Asteca.", "show": "Oxford veio antes dos astecas"},
+      {"say": "Já se ensinava lá pelo menos desde o ano mil e noventa e seis.", "show": "Já se ensinava lá desde pelo menos 1096."},
+      {"say": "A capital asteca só foi fundada por volta de mil trezentos e vinte e cinco!", "show": "A capital asteca só surgiu por volta de 1325!"}]},
+    {"id": "outro", "type": "outro", "emoji": "💬", "beats": [
+      {"say": "Qual desses você já conhecia?", "show": "Qual desses você já conhecia?"},
+      {"say": "Conta nos comentários", "show": "Conta nos comentários!"},
+      {"say": "e segue o canal para mais fatos curiosos.", "show": "Siga para mais fatos curiosos"}]}
+  ]
+}
