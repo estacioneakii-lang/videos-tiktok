@@ -1,0 +1,146 @@
+{
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "emoji": "🤯",
+   "beats": [
+    {
+     "say": "Quatro fatos curiosos",
+     "show": "4 FATOS"
+    },
+    {
+     "say": "que parecem mentira,",
+     "show": "que parecem mentira"
+    },
+    {
+     "say": "mas são verdade!",
+     "show": "mas são verdade"
+    },
+    {
+     "say": "Fica até o final!",
+     "show": "Fica até o final!"
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "type": "fact",
+   "label": "FATO 1",
+   "emoji": "🐠",
+   "emoji2": "🤰",
+   "emoji2_beat": 1,
+   "beats": [
+    {
+     "say": "Primeiro: nos cavalos-marinhos, quem engravida é o papai!",
+     "show": "Pai grávido no mar"
+    },
+    {
+     "say": "A fêmea deposita os ovos numa bolsa na barriga do macho,",
+     "show": "A fêmea põe os ovos na bolsa dele,"
+    },
+    {
+     "say": "e ele carrega os filhotes até a hora do nascimento.",
+     "show": "que carrega os filhotes até nascerem."
+    },
+    {
+     "say": "Em algumas espécies, nascem centenas de filhotes de uma vez!",
+     "show": "Nascem centenas de uma vez!"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "type": "fact",
+   "label": "FATO 2",
+   "emoji": "🗼",
+   "emoji2": "🌡️",
+   "emoji2_beat": 1,
+   "beats": [
+    {
+     "say": "Segundo: a Torre Eiffel fica mais alta no verão.",
+     "show": "A Torre Eiffel cresce no verão"
+    },
+    {
+     "say": "Com o calor, o ferro se expande,",
+     "show": "Com o calor, o ferro se expande,"
+    },
+    {
+     "say": "e ela pode crescer cerca de quinze centímetros!",
+     "show": "e ela pode crescer cerca de 15 centímetros!"
+    },
+    {
+     "say": "Quando esfria, ela volta a encolher.",
+     "show": "Quando esfria, ela volta a encolher."
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "type": "fact",
+   "label": "FATO 3",
+   "emoji": "🌳",
+   "emoji2": "🌌",
+   "emoji2_beat": 2,
+   "beats": [
+    {
+     "say": "Terceiro: a Terra tem mais árvores do que a Via Láctea tem estrelas.",
+     "show": "Mais árvores que estrelas"
+    },
+    {
+     "say": "Um estudo calculou cerca de três trilhões de árvores no planeta,",
+     "show": "Cerca de 3 trilhões de árvores no planeta,"
+    },
+    {
+     "say": "enquanto a nossa galáxia tem entre cem e quatrocentos bilhões de estrelas.",
+     "show": "e de 100 a 400 bilhões de estrelas na Via Láctea."
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "type": "fact",
+   "label": "FATO 4",
+   "emoji": "☁️",
+   "emoji2": "🐘",
+   "emoji2_beat": 2,
+   "beats": [
+    {
+     "say": "Quarto: uma nuvem fofinha pesa centenas de toneladas.",
+     "show": "Uma nuvem pesa toneladas"
+    },
+    {
+     "say": "Uma nuvem comum tem cerca de quinhentas toneladas,",
+     "show": "Uma nuvem comum tem cerca de 500 toneladas,"
+    },
+    {
+     "say": "mais ou menos o peso de oitenta elefantes!",
+     "show": "o peso de uns 80 elefantes!"
+    },
+    {
+     "say": "Ela não cai porque as gotinhas são minúsculas e o ar que sobe as sustenta.",
+     "show": "Ela não cai porque as gotinhas são minúsculas e o ar que sobe as sustenta."
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "emoji": "💬",
+   "beats": [
+    {
+     "say": "Qual desses você já conhecia?",
+     "show": "Qual desses você já conhecia?"
+    },
+    {
+     "say": "Conta nos comentários",
+     "show": "Conta nos comentários!"
+    },
+    {
+     "say": "e segue o canal para mais fatos curiosos.",
+     "show": "Siga para mais fatos curiosos"
+    }
+   ]
+  }
+ ]
+}

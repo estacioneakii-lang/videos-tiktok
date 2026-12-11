@@ -14,3 +14,7 @@
 13. Bebês têm mais ossos que adultos
 14. O Sol tem 99,8% da massa do sistema solar
 15. Oxford é mais velha que o Império Asteca
+16. Cavalo-marinho: o macho é quem engravida
+17. Torre Eiffel cresce cerca de 15 cm no verão
+18. A Terra tem mais árvores que a Via Láctea tem estrelas
+19. Uma nuvem comum pesa cerca de 500 toneladas
